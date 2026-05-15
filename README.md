@@ -32,24 +32,20 @@ A modern Android application built using Kotlin and Jetpack Compose that helps u
 
 ## 📸 Screenshots
 
-### Splash Screen
-![Splash](screenshots/splashscreen.png)
+<p align="center">
+  <img src="screenshots/splashscreen.png" width="220"/>
+  <img src="screenshots/homescreen.png" width="220"/>
+</p>
 
-### Home Screen
-![Home](screenshots/homescreen.png)
+<p align="center">
+  <img src="screenshots/fort_detailsscreen.png" width="220"/>
+  <img src="screenshots/audioguide_screen.png" width="220"/>
+</p>
 
-### Fort Details
-![Details](screenshots/fort_detailsscreen.png)
-
-### Audio Player
-![Audio](screenshots/audioguide_screen.png)
-
-### Quiz Challenge
-![Quiz](screenshots/quiz_screen.png)
-
-### AI Guide
-![AI](screenshots/aiguide_screen.png)
-
+<p align="center">
+  <img src="screenshots/quiz_screen.png" width="220"/>
+  <img src="screenshots/aiguide_screen.png" width="220"/>
+</p>
 
 ---
 
